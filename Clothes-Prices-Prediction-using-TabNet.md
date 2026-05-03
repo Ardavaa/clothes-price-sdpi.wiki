@@ -1,6 +1,12 @@
 # Prediksi Harga Pakaian menggunakan TabNet (PyTorch)
 
-Notebook ini berisi proses *machine learning* secara lengkap dan terstruktur untuk memprediksi harga pakaian. Model ini memanfaatkan **TabNet**, sebuah arsitektur *deep learning* canggih yang dirancang khusus untuk memproses data tabular.
+Artikel ini berisi proses machine learning secara lengkap dan terstruktur untuk memprediksi harga pakaian. Model ini memanfaatkan TabNet, sebuah arsitektur deep learning canggih yang dirancang khusus untuk memproses data tabular.
+
+**Penjelasan Singkat Problem**: Masalah utama dalam proyek ini adalah memprediksi harga retail pakaian berdasarkan berbagai fitur produk (Brand, Kategori, Warna, Ukuran, dan Bahan). Tantangannya terletak pada bagaimana model dapat menangkap pola non-linear dari fitur-fitur kategorikal yang dominan dalam dataset ini.
+
+**Metode yang Digunakan**: Arsitektur TabNet (Tabular Network) yang diimplementasikan menggunakan framework PyTorch. Proses mencakup Label Encoding untuk data kategorikal, pembagian data train-test, dan regresi menggunakan mekanisme attention.
+
+**Alasan Pemilihan Metode**: TabNet dipilih karena menggabungkan keunggulan Tree-based models (seperti XGBoost/LightGBM) yang efisien pada data tabular dengan keunggulan Deep Learning (seperti backpropagation dan end-to-end learning). Mekanisme sequential attention-nya memungkinkan pemilihan fitur secara otomatis yang lebih baik daripada MLP standar.
 
 ### Teknologi (Tech Stack) yang Digunakan:
 - **PyTorch**: Framework *deep learning* yang menjadi fondasi jalannya model.
@@ -373,3 +379,14 @@ plt.show()
 
 ```
 <img width="746" height="479" alt="clothes-prices_15_0" src="https://github.com/user-attachments/assets/732acb38-fe37-4e39-9d29-075d32a6e18f" />
+
+## Kesimpulan
+Berdasarkan eksperimen yang telah dilakukan:
+
+Arsitektur TabNet mampu menangani fitur kategorikal dengan baik tanpa memerlukan rekayasa fitur (feature engineering) manual yang rumit seperti One-Hot Encoding yang masif.
+
+Model mencapai titik optimal dengan cepat (epoch 22), menunjukkan efisiensi tinggi pada dataset berukuran kecil hingga menengah (1000 baris).
+
+Bahan dan Kategori pakaian adalah faktor penentu utama harga, yang dapat menjadi informasi strategis bagi produsen pakaian dalam menetapkan struktur harga produk mereka.
+
+Nilai RMSE sebesar 56.41 memberikan gambaran margin kesalahan prediksi, yang masih bisa ditingkatkan melalui hyperparameter tuning lebih lanjut atau penambahan jumlah data.
