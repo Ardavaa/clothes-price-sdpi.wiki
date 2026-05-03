@@ -385,3 +385,4 @@ plt.grid(axis='x', alpha=0.3)
 plt.show()
 
 ```
+<img width="746" height="479" alt="clothes-prices_15_0" src="https://github.com/user-attachments/assets/732acb38-fe37-4e39-9d29-075d32a6e18f" />
