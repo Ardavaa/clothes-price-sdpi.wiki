@@ -263,9 +263,7 @@ plt.show()
     
 
 
-    
-![png](clothes-prices_files/clothes-prices_7_2.png)
-    
+<img width="1483" height="1184" alt="clothes-prices_7_2" src="https://github.com/user-attachments/assets/326aee30-2726-4d0a-a238-4d45ed538ca4" />
 
 
     /tmp/ipykernel_5165/3779883396.py:30: FutureWarning: 
@@ -309,12 +307,6 @@ Selain itu, kita memisahkan fitur (`X`) dan target (`y`), serta membagi dataset 
 
 ```python
 # Memisahkan fitur (X) dan target (y)
-<img width="705" height="479" alt="clothes-prices_7_0" src="https://github.com/user-attachments/assets/1c93b423-02d5-4aea-9a80-a7e84a6a95e6" />
-<img width="1483" height="1184" alt="clothes-prices_7_2" src="https://github.com/user-attachments/assets/1ebf2bf1-780a-4efb-bf38-70a0669744dc" />
-<img width="1483" height="1184" alt="clothes-prices_7_4" src="https://github.com/user-attachments/assets/b6c6adeb-03c4-4fb7-819b-2f0ef119c382" />
-<img width="790" height="479" alt="clothes-prices_13_0" src="https://github.com/user-attachments/assets/a23624b7-55aa-4090-a431-020ad6ca707c" />
-<img width="746" height="479" alt="clothes-prices_15_0" src="https://github.com/user-attachments/assets/ebfe203c-3d2f-40d1-9c47-5b440a6e504a" />
-
 X = df.drop(columns=["Price"])
 y = df["Price"]
 
