@@ -228,72 +228,7 @@ plt.tight_layout()
 plt.show()
 
 ```
-
-
 <img width="705" height="479" alt="clothes-prices_7_0" src="https://github.com/user-attachments/assets/7ca9d05f-1bfb-4ea7-a07c-6bd349b8f2db" />
-
-
-
-    /tmp/ipykernel_5165/3779883396.py:18: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.countplot(y=df[feature], order=df[feature].value_counts().index, palette="viridis")
-    /tmp/ipykernel_5165/3779883396.py:18: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.countplot(y=df[feature], order=df[feature].value_counts().index, palette="viridis")
-    /tmp/ipykernel_5165/3779883396.py:18: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.countplot(y=df[feature], order=df[feature].value_counts().index, palette="viridis")
-    /tmp/ipykernel_5165/3779883396.py:18: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.countplot(y=df[feature], order=df[feature].value_counts().index, palette="viridis")
-    /tmp/ipykernel_5165/3779883396.py:18: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.countplot(y=df[feature], order=df[feature].value_counts().index, palette="viridis")
-    
-
-
-<img width="1483" height="1184" alt="clothes-prices_7_2" src="https://github.com/user-attachments/assets/326aee30-2726-4d0a-a238-4d45ed538ca4" />
-
-
-    /tmp/ipykernel_5165/3779883396.py:30: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.boxplot(x=df['Price'], y=df[feature], order=df[feature].value_counts().index, palette="Set2")
-    /tmp/ipykernel_5165/3779883396.py:30: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.boxplot(x=df['Price'], y=df[feature], order=df[feature].value_counts().index, palette="Set2")
-    /tmp/ipykernel_5165/3779883396.py:30: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.boxplot(x=df['Price'], y=df[feature], order=df[feature].value_counts().index, palette="Set2")
-    /tmp/ipykernel_5165/3779883396.py:30: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.boxplot(x=df['Price'], y=df[feature], order=df[feature].value_counts().index, palette="Set2")
-    /tmp/ipykernel_5165/3779883396.py:30: FutureWarning: 
-    
-    Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
-    
-      sns.boxplot(x=df['Price'], y=df[feature], order=df[feature].value_counts().index, palette="Set2")
-    
-
-
-    
 <img width="1483" height="1184" alt="clothes-prices_7_4" src="https://github.com/user-attachments/assets/7c7d588b-048b-4a7c-813c-e454354cbe25" />
 
 
